@@ -1,0 +1,361 @@
+week_start,brand,campaign,channel,spend,revenue,impressions
+2026-10-05,Brand 1,Campaign 1,Meta,5914.28,22436.73,675375
+2026-10-05,Brand 1,Campaign 1,Google Search,5344.35,27093.32,1699298
+2026-10-05,Brand 1,Campaign 1,YouTube,3259.43,7550.81,238864
+2026-10-05,Brand 1,Campaign 1,TikTok,2937.31,7582.39,171019
+2026-10-05,Brand 1,Campaign 1,Programmatic Display,1842.12,3265.38,86972
+2026-10-05,Brand 1,Campaign 2,Meta,3881.54,13546.54,446561
+2026-10-05,Brand 1,Campaign 2,Google Search,4237.02,18428.37,1233367
+2026-10-05,Brand 1,Campaign 2,YouTube,2307.15,4487.78,150279
+2026-10-05,Brand 1,Campaign 2,TikTok,1836.80,4121.52,100858
+2026-10-05,Brand 1,Campaign 2,Programmatic Display,1557.96,2119.30,75666
+2026-10-05,Brand 1,Campaign 3,Meta,3017.21,8483.14,317586
+2026-10-05,Brand 1,Campaign 3,Google Search,2831.58,10313.52,845610
+2026-10-05,Brand 1,Campaign 3,YouTube,2068.73,3888.94,157821
+2026-10-05,Brand 1,Campaign 3,TikTok,1434.16,2850.81,82219
+2026-10-05,Brand 1,Campaign 3,Programmatic Display,983.55,1058.52,47087
+2026-10-05,Brand 2,Campaign 1,Meta,4850.60,16970.66,499000
+2026-10-05,Brand 2,Campaign 1,Google Search,5118.36,24231.63,1439712
+2026-10-05,Brand 2,Campaign 1,YouTube,2738.75,6001.79,194450
+2026-10-05,Brand 2,Campaign 1,TikTok,2574.24,6201.85,142692
+2026-10-05,Brand 2,Campaign 1,Programmatic Display,1817.96,2763.76,78829
+2026-10-05,Brand 2,Campaign 2,Meta,3066.50,12008.63,352749
+2026-10-05,Brand 2,Campaign 2,Google Search,3393.85,17016.47,1006782
+2026-10-05,Brand 2,Campaign 2,YouTube,1848.66,4166.55,139891
+2026-10-05,Brand 2,Campaign 2,TikTok,1422.70,4502.00,85317
+2026-10-05,Brand 2,Campaign 2,Programmatic Display,1111.33,2111.72,46786
+2026-10-05,Brand 2,Campaign 3,Meta,2607.79,6037.82,270153
+2026-10-05,Brand 2,Campaign 3,Google Search,2056.18,6701.91,703077
+2026-10-05,Brand 2,Campaign 3,YouTube,1636.54,2456.39,125893
+2026-10-05,Brand 2,Campaign 3,TikTok,1027.36,1952.53,66677
+2026-10-05,Brand 2,Campaign 3,Programmatic Display,912.23,927.82,45522
+2026-10-05,Brand 3,Campaign 1,Meta,3198.91,10757.57,355091
+2026-10-05,Brand 3,Campaign 1,Google Search,2988.36,13728.24,854185
+2026-10-05,Brand 3,Campaign 1,YouTube,1841.77,4141.75,124793
+2026-10-05,Brand 3,Campaign 1,TikTok,1622.86,4293.98,97434
+2026-10-05,Brand 3,Campaign 1,Programmatic Display,1393.73,2186.55,64296
+2026-10-05,Brand 3,Campaign 2,Meta,2774.89,7408.99,271889
+2026-10-05,Brand 3,Campaign 2,Google Search,2525.69,10628.66,749733
+2026-10-05,Brand 3,Campaign 2,YouTube,1360.41,2567.87,105731
+2026-10-05,Brand 3,Campaign 2,TikTok,1022.60,2504.09,66712
+2026-10-05,Brand 3,Campaign 2,Programmatic Display,902.18,1128.59,37758
+2026-10-05,Brand 3,Campaign 3,Meta,1723.22,8136.92,171901
+2026-10-05,Brand 3,Campaign 3,Google Search,1910.47,10344.51,635676
+2026-10-05,Brand 3,Campaign 3,YouTube,1234.73,3080.48,82469
+2026-10-05,Brand 3,Campaign 3,TikTok,959.50,2795.63,54992
+2026-10-05,Brand 3,Campaign 3,Programmatic Display,712.47,1448.86,33125
+2026-10-12,Brand 1,Campaign 1,Meta,5828.57,24462.02,577209
+2026-10-12,Brand 1,Campaign 1,Google Search,4801.53,23408.89,1484183
+2026-10-12,Brand 1,Campaign 1,YouTube,3250.30,7063.32,226071
+2026-10-12,Brand 1,Campaign 1,TikTok,2868.80,7628.87,169072
+2026-10-12,Brand 1,Campaign 1,Programmatic Display,2440.14,4580.35,114396
+2026-10-12,Brand 1,Campaign 2,Meta,4948.48,15792.52,483424
+2026-10-12,Brand 1,Campaign 2,Google Search,3624.53,13564.20,1225591
+2026-10-12,Brand 1,Campaign 2,YouTube,2977.30,6391.00,192301
+2026-10-12,Brand 1,Campaign 2,TikTok,2192.04,5221.01,138975
+2026-10-12,Brand 1,Campaign 2,Programmatic Display,1549.01,2393.82,64428
+2026-10-12,Brand 1,Campaign 3,Meta,3163.15,8911.29,359612
+2026-10-12,Brand 1,Campaign 3,Google Search,3007.72,11377.32,995042
+2026-10-12,Brand 1,Campaign 3,YouTube,2105.07,3342.54,155929
+2026-10-12,Brand 1,Campaign 3,TikTok,1572.83,3491.61,93743
+2026-10-12,Brand 1,Campaign 3,Programmatic Display,1187.18,1517.91,54748
+2026-10-12,Brand 2,Campaign 1,Meta,5394.94,17102.89,577278
+2026-10-12,Brand 2,Campaign 1,Google Search,4832.85,19181.64,1552372
+2026-10-12,Brand 2,Campaign 1,YouTube,3581.75,7874.88,267516
+2026-10-12,Brand 2,Campaign 1,TikTok,2261.68,5960.49,139290
+2026-10-12,Brand 2,Campaign 1,Programmatic Display,1787.53,2781.62,74487
+2026-10-12,Brand 2,Campaign 2,Meta,3913.23,14589.14,420263
+2026-10-12,Brand 2,Campaign 2,Google Search,3257.28,17320.53,1058278
+2026-10-12,Brand 2,Campaign 2,YouTube,2182.20,5819.77,168978
+2026-10-12,Brand 2,Campaign 2,TikTok,1518.01,4306.14,88339
+2026-10-12,Brand 2,Campaign 2,Programmatic Display,1342.08,2310.61,56972
+2026-10-12,Brand 2,Campaign 3,Meta,2916.46,7645.32,303430
+2026-10-12,Brand 2,Campaign 3,Google Search,2614.99,8560.59,844299
+2026-10-12,Brand 2,Campaign 3,YouTube,1418.90,2175.73,107552
+2026-10-12,Brand 2,Campaign 3,TikTok,1315.39,2771.12,77877
+2026-10-12,Brand 2,Campaign 3,Programmatic Display,932.69,993.03,39310
+2026-10-12,Brand 3,Campaign 1,Meta,3636.14,14031.23,409446
+2026-10-12,Brand 3,Campaign 1,Google Search,3483.58,18642.89,1040023
+2026-10-12,Brand 3,Campaign 1,YouTube,1967.21,4286.33,134196
+2026-10-12,Brand 3,Campaign 1,TikTok,1497.50,4003.78,93039
+2026-10-12,Brand 3,Campaign 1,Programmatic Display,1271.66,1914.11,61723
+2026-10-12,Brand 3,Campaign 2,Meta,2975.99,8672.56,286614
+2026-10-12,Brand 3,Campaign 2,Google Search,2011.10,8738.36,570837
+2026-10-12,Brand 3,Campaign 2,YouTube,1657.64,3069.19,113880
+2026-10-12,Brand 3,Campaign 2,TikTok,1272.32,2537.06,71494
+2026-10-12,Brand 3,Campaign 2,Programmatic Display,897.67,1034.26,43493
+2026-10-12,Brand 3,Campaign 3,Meta,1916.14,7218.46,183423
+2026-10-12,Brand 3,Campaign 3,Google Search,1944.55,10706.41,623466
+2026-10-12,Brand 3,Campaign 3,YouTube,1306.05,3570.86,101843
+2026-10-12,Brand 3,Campaign 3,TikTok,987.81,2889.35,59569
+2026-10-12,Brand 3,Campaign 3,Programmatic Display,657.83,1055.94,29734
+2026-10-19,Brand 1,Campaign 1,Meta,6896.35,24758.15,692880
+2026-10-19,Brand 1,Campaign 1,Google Search,5562.11,30656.10,1745257
+2026-10-19,Brand 1,Campaign 1,YouTube,4021.49,10255.30,281131
+2026-10-19,Brand 1,Campaign 1,TikTok,3171.38,10352.64,176336
+2026-10-19,Brand 1,Campaign 1,Programmatic Display,2562.34,4631.65,107849
+2026-10-19,Brand 1,Campaign 2,Meta,4792.26,15441.85,545809
+2026-10-19,Brand 1,Campaign 2,Google Search,4212.34,18121.04,1416220
+2026-10-19,Brand 1,Campaign 2,YouTube,3175.61,6789.44,225182
+2026-10-19,Brand 1,Campaign 2,TikTok,2286.28,5081.46,144712
+2026-10-19,Brand 1,Campaign 2,Programmatic Display,1863.45,2658.97,88389
+2026-10-19,Brand 1,Campaign 3,Meta,2961.32,8474.91,341674
+2026-10-19,Brand 1,Campaign 3,Google Search,3333.59,11881.37,1102333
+2026-10-19,Brand 1,Campaign 3,YouTube,1839.25,3258.23,140723
+2026-10-19,Brand 1,Campaign 3,TikTok,1391.74,2500.74,83350
+2026-10-19,Brand 1,Campaign 3,Programmatic Display,1151.11,1411.45,52191
+2026-10-19,Brand 2,Campaign 1,Meta,4636.02,16407.07,445454
+2026-10-19,Brand 2,Campaign 1,Google Search,5297.20,21758.08,1600747
+2026-10-19,Brand 2,Campaign 1,YouTube,3519.84,6544.55,233751
+2026-10-19,Brand 2,Campaign 1,TikTok,2442.05,6482.61,158066
+2026-10-19,Brand 2,Campaign 1,Programmatic Display,1997.37,3213.76,90655
+2026-10-19,Brand 2,Campaign 2,Meta,4289.34,16707.47,426352
+2026-10-19,Brand 2,Campaign 2,Google Search,3429.21,19054.55,1120675
+2026-10-19,Brand 2,Campaign 2,YouTube,2362.49,6345.18,180346
+2026-10-19,Brand 2,Campaign 2,TikTok,1731.60,5467.95,102452
+2026-10-19,Brand 2,Campaign 2,Programmatic Display,1460.03,3053.53,62492
+2026-10-19,Brand 2,Campaign 3,Meta,2984.12,8295.72,315640
+2026-10-19,Brand 2,Campaign 3,Google Search,2483.21,7793.19,781575
+2026-10-19,Brand 2,Campaign 3,YouTube,1621.54,2566.06,104884
+2026-10-19,Brand 2,Campaign 3,TikTok,1386.10,2659.02,82335
+2026-10-19,Brand 2,Campaign 3,Programmatic Display,1030.35,1153.10,46750
+2026-10-19,Brand 3,Campaign 1,Meta,3996.58,12781.31,423949
+2026-10-19,Brand 3,Campaign 1,Google Search,3314.00,17761.70,1123324
+2026-10-19,Brand 3,Campaign 1,YouTube,2110.97,4624.71,139534
+2026-10-19,Brand 3,Campaign 1,TikTok,1667.16,4896.20,109134
+2026-10-19,Brand 3,Campaign 1,Programmatic Display,1313.69,1978.29,56028
+2026-10-19,Brand 3,Campaign 2,Meta,2795.49,9259.70,272455
+2026-10-19,Brand 3,Campaign 2,Google Search,2633.60,9482.73,772650
+2026-10-19,Brand 3,Campaign 2,YouTube,1487.45,2885.25,102465
+2026-10-19,Brand 3,Campaign 2,TikTok,1162.27,2748.16,64874
+2026-10-19,Brand 3,Campaign 2,Programmatic Display,1010.46,1218.57,46026
+2026-10-19,Brand 3,Campaign 3,Meta,1998.36,7404.28,211630
+2026-10-19,Brand 3,Campaign 3,Google Search,1907.13,10000.61,585655
+2026-10-19,Brand 3,Campaign 3,YouTube,1307.41,2962.58,87862
+2026-10-19,Brand 3,Campaign 3,TikTok,1010.29,3189.01,61592
+2026-10-19,Brand 3,Campaign 3,Programmatic Display,835.67,1512.35,40695
+2026-10-26,Brand 1,Campaign 1,Meta,6181.04,25920.09,691041
+2026-10-26,Brand 1,Campaign 1,Google Search,6778.62,34751.13,2039935
+2026-10-26,Brand 1,Campaign 1,YouTube,4543.38,10372.37,356872
+2026-10-26,Brand 1,Campaign 1,TikTok,3375.58,9334.33,193915
+2026-10-26,Brand 1,Campaign 1,Programmatic Display,2511.87,4139.68,104973
+2026-10-26,Brand 1,Campaign 2,Meta,5542.24,17010.05,617222
+2026-10-26,Brand 1,Campaign 2,Google Search,4027.07,16644.89,1305074
+2026-10-26,Brand 1,Campaign 2,YouTube,2586.51,4638.46,191489
+2026-10-26,Brand 1,Campaign 2,TikTok,2547.90,6779.67,142540
+2026-10-26,Brand 1,Campaign 2,Programmatic Display,1767.01,2589.55,80363
+2026-10-26,Brand 1,Campaign 3,Meta,3547.17,8392.48,341316
+2026-10-26,Brand 1,Campaign 3,Google Search,2666.72,8200.63,841962
+2026-10-26,Brand 1,Campaign 3,YouTube,2024.97,3250.58,134415
+2026-10-26,Brand 1,Campaign 3,TikTok,1368.91,2486.29,88609
+2026-10-26,Brand 1,Campaign 3,Programmatic Display,1348.98,1677.55,56353
+2026-10-26,Brand 2,Campaign 1,Meta,4864.07,17935.76,508123
+2026-10-26,Brand 2,Campaign 1,Google Search,5440.26,23469.42,1688846
+2026-10-26,Brand 2,Campaign 1,YouTube,3375.41,6819.57,245967
+2026-10-26,Brand 2,Campaign 1,TikTok,2152.01,5739.09,139405
+2026-10-26,Brand 2,Campaign 1,Programmatic Display,1772.59,2572.96,84428
+2026-10-26,Brand 2,Campaign 2,Meta,3808.64,15698.43,374054
+2026-10-26,Brand 2,Campaign 2,Google Search,3541.29,18829.23,1193678
+2026-10-26,Brand 2,Campaign 2,YouTube,2564.88,7391.29,196423
+2026-10-26,Brand 2,Campaign 2,TikTok,1832.47,6089.05,113271
+2026-10-26,Brand 2,Campaign 2,Programmatic Display,1373.77,3007.56,66250
+2026-10-26,Brand 2,Campaign 3,Meta,2596.94,7057.61,286726
+2026-10-26,Brand 2,Campaign 3,Google Search,2730.16,9826.41,837072
+2026-10-26,Brand 2,Campaign 3,YouTube,1879.86,3133.77,139506
+2026-10-26,Brand 2,Campaign 3,TikTok,1361.03,2738.26,80931
+2026-10-26,Brand 2,Campaign 3,Programmatic Display,1045.45,1023.27,46016
+2026-10-26,Brand 3,Campaign 1,Meta,3883.36,12235.20,396971
+2026-10-26,Brand 3,Campaign 1,Google Search,3674.81,18277.65,1086850
+2026-10-26,Brand 3,Campaign 1,YouTube,2665.76,6112.32,184235
+2026-10-26,Brand 3,Campaign 1,TikTok,1848.55,5130.80,112774
+2026-10-26,Brand 3,Campaign 1,Programmatic Display,1326.56,2339.99,62013
+2026-10-26,Brand 3,Campaign 2,Meta,2969.05,9666.74,342540
+2026-10-26,Brand 3,Campaign 2,Google Search,2159.25,9197.09,706992
+2026-10-26,Brand 3,Campaign 2,YouTube,1557.34,2877.03,101237
+2026-10-26,Brand 3,Campaign 2,TikTok,1144.88,2601.97,63814
+2026-10-26,Brand 3,Campaign 2,Programmatic Display,906.76,1344.79,41629
+2026-10-26,Brand 3,Campaign 3,Meta,2245.25,9657.06,239555
+2026-10-26,Brand 3,Campaign 3,Google Search,2315.44,12516.84,768368
+2026-10-26,Brand 3,Campaign 3,YouTube,1173.12,2867.89,88139
+2026-10-26,Brand 3,Campaign 3,TikTok,870.44,2840.10,49166
+2026-10-26,Brand 3,Campaign 3,Programmatic Display,777.36,1221.04,35302
+2026-11-02,Brand 1,Campaign 1,Meta,7192.13,25972.57,824486
+2026-11-02,Brand 1,Campaign 1,Google Search,6114.99,33631.78,1948323
+2026-11-02,Brand 1,Campaign 1,YouTube,4007.59,9484.04,295136
+2026-11-02,Brand 1,Campaign 1,TikTok,3188.98,9338.38,201644
+2026-11-02,Brand 1,Campaign 1,Programmatic Display,2286.95,3600.00,98651
+2026-11-02,Brand 1,Campaign 2,Meta,4503.98,12927.31,498249
+2026-11-02,Brand 1,Campaign 2,Google Search,4542.90,21059.88,1490175
+2026-11-02,Brand 1,Campaign 2,YouTube,2709.33,5848.45,210726
+2026-11-02,Brand 1,Campaign 2,TikTok,2048.45,5376.81,122398
+2026-11-02,Brand 1,Campaign 2,Programmatic Display,1814.73,2788.72,78259
+2026-11-02,Brand 1,Campaign 3,Meta,3504.39,9689.68,385315
+2026-11-02,Brand 1,Campaign 3,Google Search,3102.26,11709.99,1030861
+2026-11-02,Brand 1,Campaign 3,YouTube,2152.91,3020.15,157600
+2026-11-02,Brand 1,Campaign 3,TikTok,1545.18,2746.56,85257
+2026-11-02,Brand 1,Campaign 3,Programmatic Display,1228.27,1233.75,55192
+2026-11-02,Brand 2,Campaign 1,Meta,6092.13,20246.39,610768
+2026-11-02,Brand 2,Campaign 1,Google Search,5348.78,23839.68,1764418
+2026-11-02,Brand 2,Campaign 1,YouTube,3512.12,8157.24,273575
+2026-11-02,Brand 2,Campaign 1,TikTok,2793.44,6725.29,156225
+2026-11-02,Brand 2,Campaign 1,Programmatic Display,2269.15,3592.35,105721
+2026-11-02,Brand 2,Campaign 2,Meta,3888.49,16794.43,424462
+2026-11-02,Brand 2,Campaign 2,Google Search,3725.13,23536.97,1195092
+2026-11-02,Brand 2,Campaign 2,YouTube,2621.15,6847.19,177824
+2026-11-02,Brand 2,Campaign 2,TikTok,2089.94,8031.72,136258
+2026-11-02,Brand 2,Campaign 2,Programmatic Display,1224.69,2208.72,53117
+2026-11-02,Brand 2,Campaign 3,Meta,2834.92,7145.33,274686
+2026-11-02,Brand 2,Campaign 3,Google Search,2642.61,7854.32,757511
+2026-11-02,Brand 2,Campaign 3,YouTube,1832.02,2803.67,134289
+2026-11-02,Brand 2,Campaign 3,TikTok,1255.35,2337.92,71678
+2026-11-02,Brand 2,Campaign 3,Programmatic Display,967.41,1106.19,46950
+2026-11-02,Brand 3,Campaign 1,Meta,3541.55,11489.63,395847
+2026-11-02,Brand 3,Campaign 1,Google Search,3789.64,19484.55,1116323
+2026-11-02,Brand 3,Campaign 1,YouTube,2380.72,4944.69,180590
+2026-11-02,Brand 3,Campaign 1,TikTok,1755.17,4968.32,116781
+2026-11-02,Brand 3,Campaign 1,Programmatic Display,1346.56,2145.58,64220
+2026-11-02,Brand 3,Campaign 2,Meta,3266.12,10017.20,334812
+2026-11-02,Brand 3,Campaign 2,Google Search,2294.46,10561.49,656576
+2026-11-02,Brand 3,Campaign 2,YouTube,1522.34,2979.99,108409
+2026-11-02,Brand 3,Campaign 2,TikTok,1377.56,3129.24,88088
+2026-11-02,Brand 3,Campaign 2,Programmatic Display,885.92,1135.96,41574
+2026-11-02,Brand 3,Campaign 3,Meta,2028.87,7230.68,223175
+2026-11-02,Brand 3,Campaign 3,Google Search,2209.51,10597.63,641160
+2026-11-02,Brand 3,Campaign 3,YouTube,1332.62,3245.30,92643
+2026-11-02,Brand 3,Campaign 3,TikTok,924.16,2775.86,56785
+2026-11-02,Brand 3,Campaign 3,Programmatic Display,913.96,1667.26,44978
+2026-11-09,Brand 1,Campaign 1,Meta,7066.06,31184.09,714753
+2026-11-09,Brand 1,Campaign 1,Google Search,6125.45,33272.66,2080611
+2026-11-09,Brand 1,Campaign 1,YouTube,4831.57,11535.40,335565
+2026-11-09,Brand 1,Campaign 1,TikTok,3109.33,9461.05,184509
+2026-11-09,Brand 1,Campaign 1,Programmatic Display,2435.01,4095.99,112094
+2026-11-09,Brand 1,Campaign 2,Meta,5881.27,18575.71,660730
+2026-11-09,Brand 1,Campaign 2,Google Search,4951.53,19328.41,1627490
+2026-11-09,Brand 1,Campaign 2,YouTube,3610.23,6609.13,233232
+2026-11-09,Brand 1,Campaign 2,TikTok,2441.40,5901.72,149960
+2026-11-09,Brand 1,Campaign 2,Programmatic Display,2154.46,3081.04,103890
+2026-11-09,Brand 1,Campaign 3,Meta,3129.18,7746.30,348364
+2026-11-09,Brand 1,Campaign 3,Google Search,2835.69,8448.89,928168
+2026-11-09,Brand 1,Campaign 3,YouTube,2418.60,3292.43,177391
+2026-11-09,Brand 1,Campaign 3,TikTok,1446.92,2868.43,90305
+2026-11-09,Brand 1,Campaign 3,Programmatic Display,1163.78,1172.56,55706
+2026-11-09,Brand 2,Campaign 1,Meta,6038.80,21781.72,622235
+2026-11-09,Brand 2,Campaign 1,Google Search,5137.26,26221.49,1660743
+2026-11-09,Brand 2,Campaign 1,YouTube,3593.15,7594.21,267994
+2026-11-09,Brand 2,Campaign 1,TikTok,2868.59,8180.65,170745
+2026-11-09,Brand 2,Campaign 1,Programmatic Display,2305.53,3587.69,112205
+2026-11-09,Brand 2,Campaign 2,Meta,4585.44,23238.64,520196
+2026-11-09,Brand 2,Campaign 2,Google Search,4299.13,28209.64,1349888
+2026-11-09,Brand 2,Campaign 2,YouTube,2678.83,8326.39,188344
+2026-11-09,Brand 2,Campaign 2,TikTok,1844.90,6057.41,117206
+2026-11-09,Brand 2,Campaign 2,Programmatic Display,1686.54,3386.83,71565
+2026-11-09,Brand 2,Campaign 3,Meta,2733.93,6503.64,275811
+2026-11-09,Brand 2,Campaign 3,Google Search,3080.51,9028.26,925777
+2026-11-09,Brand 2,Campaign 3,YouTube,1592.00,2466.63,119989
+2026-11-09,Brand 2,Campaign 3,TikTok,1220.17,2022.94,73339
+2026-11-09,Brand 2,Campaign 3,Programmatic Display,1076.48,1263.50,44393
+2026-11-09,Brand 3,Campaign 1,Meta,3706.93,12231.81,368146
+2026-11-09,Brand 3,Campaign 1,Google Search,3479.95,17684.53,1108101
+2026-11-09,Brand 3,Campaign 1,YouTube,2311.31,4711.14,157864
+2026-11-09,Brand 3,Campaign 1,TikTok,1704.32,4940.33,99402
+2026-11-09,Brand 3,Campaign 1,Programmatic Display,1491.27,2527.52,67507
+2026-11-09,Brand 3,Campaign 2,Meta,2784.42,9674.70,317379
+2026-11-09,Brand 3,Campaign 2,Google Search,2572.08,11188.23,877243
+2026-11-09,Brand 3,Campaign 2,YouTube,1790.61,3280.45,116382
+2026-11-09,Brand 3,Campaign 2,TikTok,1531.25,3991.74,90667
+2026-11-09,Brand 3,Campaign 2,Programmatic Display,1058.69,1490.45,45952
+2026-11-09,Brand 3,Campaign 3,Meta,2752.98,10321.18,274579
+2026-11-09,Brand 3,Campaign 3,Google Search,1843.05,8948.76,561157
+2026-11-09,Brand 3,Campaign 3,YouTube,1568.21,3678.17,114391
+2026-11-09,Brand 3,Campaign 3,TikTok,968.96,2456.35,56632
+2026-11-09,Brand 3,Campaign 3,Programmatic Display,779.37,1352.20,35540
+2026-11-16,Brand 1,Campaign 1,Meta,7745.71,36285.07,777263
+2026-11-16,Brand 1,Campaign 1,Google Search,6765.46,35126.55,2228532
+2026-11-16,Brand 1,Campaign 1,YouTube,3796.23,10579.24,289933
+2026-11-16,Brand 1,Campaign 1,TikTok,3671.51,10581.95,212276
+2026-11-16,Brand 1,Campaign 1,Programmatic Display,2773.15,4629.31,125550
+2026-11-16,Brand 1,Campaign 2,Meta,5527.54,19180.29,591928
+2026-11-16,Brand 1,Campaign 2,Google Search,5560.38,22422.30,1838163
+2026-11-16,Brand 1,Campaign 2,YouTube,3264.61,6938.08,214108
+2026-11-16,Brand 1,Campaign 2,TikTok,2756.82,6132.83,168529
+2026-11-16,Brand 1,Campaign 2,Programmatic Display,1968.04,2492.68,95396
+2026-11-16,Brand 1,Campaign 3,Meta,3509.53,8018.86,338099
+2026-11-16,Brand 1,Campaign 3,Google Search,3152.85,10129.87,1027659
+2026-11-16,Brand 1,Campaign 3,YouTube,2138.06,3302.84,140676
+2026-11-16,Brand 1,Campaign 3,TikTok,1620.89,2939.64,107408
+2026-11-16,Brand 1,Campaign 3,Programmatic Display,1430.80,1566.74,58693
+2026-11-16,Brand 2,Campaign 1,Meta,5971.46,21475.53,595571
+2026-11-16,Brand 2,Campaign 1,Google Search,5687.33,26079.85,1603283
+2026-11-16,Brand 2,Campaign 1,YouTube,4268.65,9675.67,287019
+2026-11-16,Brand 2,Campaign 1,TikTok,2887.15,7178.86,170638
+2026-11-16,Brand 2,Campaign 1,Programmatic Display,2195.89,3156.25,96566
+2026-11-16,Brand 2,Campaign 2,Meta,4199.64,21027.63,420534
+2026-11-16,Brand 2,Campaign 2,Google Search,3554.40,24437.92,1072849
+2026-11-16,Brand 2,Campaign 2,YouTube,2951.66,8909.37,220269
+2026-11-16,Brand 2,Campaign 2,TikTok,1854.37,7362.64,103221
+2026-11-16,Brand 2,Campaign 2,Programmatic Display,1355.32,2598.48,63794
+2026-11-16,Brand 2,Campaign 3,Meta,3293.71,7288.44,339930
+2026-11-16,Brand 2,Campaign 3,Google Search,3072.00,10184.24,881299
+2026-11-16,Brand 2,Campaign 3,YouTube,1707.43,2319.81,112790
+2026-11-16,Brand 2,Campaign 3,TikTok,1356.01,2230.66,89096
+2026-11-16,Brand 2,Campaign 3,Programmatic Display,1061.24,1125.38,49658
+2026-11-16,Brand 3,Campaign 1,Meta,4687.45,18023.85,482160
+2026-11-16,Brand 3,Campaign 1,Google Search,3708.45,17534.11,1046575
+2026-11-16,Brand 3,Campaign 1,YouTube,2526.43,5838.02,197854
+2026-11-16,Brand 3,Campaign 1,TikTok,2122.72,6017.87,131443
+2026-11-16,Brand 3,Campaign 1,Programmatic Display,1299.60,1963.86,57208
+2026-11-16,Brand 3,Campaign 2,Meta,3240.17,9496.76,332722
+2026-11-16,Brand 3,Campaign 2,Google Search,2797.84,13100.79,931187
+2026-11-16,Brand 3,Campaign 2,YouTube,1922.18,3527.72,144617
+2026-11-16,Brand 3,Campaign 2,TikTok,1563.65,3915.18,91972
+2026-11-16,Brand 3,Campaign 2,Programmatic Display,1085.14,1416.34,51429
+2026-11-16,Brand 3,Campaign 3,Meta,2842.16,9943.06,312062
+2026-11-16,Brand 3,Campaign 3,Google Search,2456.67,10741.42,836017
+2026-11-16,Brand 3,Campaign 3,YouTube,1544.74,3083.98,101141
+2026-11-16,Brand 3,Campaign 3,TikTok,1030.49,2796.67,64916
+2026-11-16,Brand 3,Campaign 3,Programmatic Display,823.52,1396.54,36393
+2026-11-23,Brand 1,Campaign 1,Meta,7594.83,29459.43,875176
+2026-11-23,Brand 1,Campaign 1,Google Search,6156.39,38956.30,1940580
+2026-11-23,Brand 1,Campaign 1,YouTube,4691.95,12534.74,319345
+2026-11-23,Brand 1,Campaign 1,TikTok,3880.39,14145.94,250109
+2026-11-23,Brand 1,Campaign 1,Programmatic Display,2769.85,4738.25,134077
+2026-11-23,Brand 1,Campaign 2,Meta,5394.66,18482.35,538428
+2026-11-23,Brand 1,Campaign 2,Google Search,5298.44,24202.95,1551639
+2026-11-23,Brand 1,Campaign 2,YouTube,3505.62,6084.09,226964
+2026-11-23,Brand 1,Campaign 2,TikTok,2343.22,6260.10,154494
+2026-11-23,Brand 1,Campaign 2,Programmatic Display,2111.78,2779.73,99277
+2026-11-23,Brand 1,Campaign 3,Meta,4113.81,9349.66,440991
+2026-11-23,Brand 1,Campaign 3,Google Search,3771.00,10549.15,1107620
+2026-11-23,Brand 1,Campaign 3,YouTube,2281.90,3014.40,159288
+2026-11-23,Brand 1,Campaign 3,TikTok,1764.04,2908.39,107334
+2026-11-23,Brand 1,Campaign 3,Programmatic Display,1248.71,1309.71,54853
+2026-11-23,Brand 2,Campaign 1,Meta,6672.07,20501.78,726342
+2026-11-23,Brand 2,Campaign 1,Google Search,5146.12,26715.42,1640356
+2026-11-23,Brand 2,Campaign 1,YouTube,3805.34,7950.38,278539
+2026-11-23,Brand 2,Campaign 1,TikTok,3043.56,8541.97,193744
+2026-11-23,Brand 2,Campaign 1,Programmatic Display,2230.45,3804.59,108242
+2026-11-23,Brand 2,Campaign 2,Meta,4957.18,23938.26,514916
+2026-11-23,Brand 2,Campaign 2,Google Search,4111.79,30134.58,1291609
+2026-11-23,Brand 2,Campaign 2,YouTube,2708.16,8123.40,209081
+2026-11-23,Brand 2,Campaign 2,TikTok,1907.55,6431.74,120825
+2026-11-23,Brand 2,Campaign 2,Programmatic Display,1756.22,4038.04,81385
+2026-11-23,Brand 2,Campaign 3,Meta,3441.81,7779.77,369066
+2026-11-23,Brand 2,Campaign 3,Google Search,2508.31,7322.52,775530
+2026-11-23,Brand 2,Campaign 3,YouTube,1921.52,2744.78,124952
+2026-11-23,Brand 2,Campaign 3,TikTok,1524.20,2781.53,87556
+2026-11-23,Brand 2,Campaign 3,Programmatic Display,1054.92,1076.03,45417
+2026-11-23,Brand 3,Campaign 1,Meta,3899.98,15297.28,448824
+2026-11-23,Brand 3,Campaign 1,Google Search,4232.43,22240.75,1301844
+2026-11-23,Brand 3,Campaign 1,YouTube,2934.16,6037.81,219920
+2026-11-23,Brand 3,Campaign 1,TikTok,2056.40,6157.52,114624
+2026-11-23,Brand 3,Campaign 1,Programmatic Display,1705.52,2443.67,78106
+2026-11-23,Brand 3,Campaign 2,Meta,3632.94,10534.44,362829
+2026-11-23,Brand 3,Campaign 2,Google Search,2706.57,11556.87,771817
+2026-11-23,Brand 3,Campaign 2,YouTube,2147.59,4700.99,150247
+2026-11-23,Brand 3,Campaign 2,TikTok,1378.01,3543.00,75930
+2026-11-23,Brand 3,Campaign 2,Programmatic Display,962.46,1532.73,42066
+2026-11-23,Brand 3,Campaign 3,Meta,2558.78,9485.84,295056
+2026-11-23,Brand 3,Campaign 3,Google Search,2285.09,9648.87,684862
+2026-11-23,Brand 3,Campaign 3,YouTube,1730.76,3930.96,116096
+2026-11-23,Brand 3,Campaign 3,TikTok,1268.78,3143.58,76472
+2026-11-23,Brand 3,Campaign 3,Programmatic Display,807.80,1305.60,40356

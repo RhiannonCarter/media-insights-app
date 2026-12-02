@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brand Media Performance</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <main class="bm">
+    <header class="bm-head" id="summary">
+      <div class="bm-titlerow">
+        <h1 class="bm-title">Brand Media Performance</h1>
+        <span class="bm-chip">Sample data</span>
+        <label class="bm-filter" for="brand-filter">Brand
+          <select id="brand-filter" class="bm-select">
+            <option value="">All Brands</option>
+            <option value="Brand 1">Brand 1</option>
+            <option value="Brand 2">Brand 2</option>
+            <option value="Brand 3">Brand 3</option>
+          </select>
+        </label>
+      </div>
+      <p class="bm-lede" id="lede">Loading media data…</p>
+      <p class="bm-sub">Last 4 weeks: <span id="period">—</span>. Changes compare with the 4 weeks before.</p>
+      <p class="bm-error" id="error" hidden></p>
+    </header>
+
+    <div class="bm-cards">
+      <section class="bm-card" id="card-roas">
+        <div class="bm-label">ROAS <small>(revenue ÷ spend)</small></div>
+        <div class="bm-value" data-kpi="roas">—</div>
+        <div class="bm-delta"><span data-delta="roas">—</span> vs prior 4 weeks</div>
+        <div class="bm-chart" data-chart="roas"></div>
+      </section>
+      <section class="bm-card" id="card-spend">
+        <div class="bm-label">Spend</div>
+        <div class="bm-value" data-kpi="spend">—</div>
+        <div class="bm-delta"><span data-delta="spend">—</span> vs prior 4 weeks</div>
+        <div class="bm-chart" data-chart="spend"></div>
+      </section>
+      <section class="bm-card" id="card-impressions">
+        <div class="bm-label">Impressions</div>
+        <div class="bm-value" data-kpi="impressions">—</div>
+        <div class="bm-delta"><span data-delta="impressions">—</span> vs prior 4 weeks</div>
+        <div class="bm-chart" data-chart="impressions"></div>
+      </section>
+    </div>
+
+    <section class="bm-section" id="campaigns">
+      <h2 class="bm-h2">By campaign, last 4 weeks</h2>
+      <div class="bm-tablewrap">
+        <table class="bm-table">
+          <thead>
+            <tr><th>Brand</th><th class="left">Campaign</th><th>ROAS</th><th>Spend</th><th>Impressions</th></tr>
+          </thead>
+          <tbody id="campaign-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bm-section" id="channels">
+      <h2 class="bm-h2">By channel, last 4 weeks</h2>
+      <div class="bm-tablewrap">
+        <table class="bm-table">
+          <thead>
+            <tr><th>Channel</th><th>Spend</th><th>Impressions</th><th>CPM</th><th>Revenue</th><th>ROAS</th></tr>
+          </thead>
+          <tbody id="channel-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <details class="bm-notes" id="definitions">
+      <summary>Definitions</summary>
+      <dl>
+        <dt>ROAS</dt><dd>Return on ad spend: attributed revenue divided by media spend. 3.00x means $3 of revenue for every $1 spent.</dd>
+        <dt>Spend</dt><dd>Media cost across all channels, before agency fees.</dd>
+        <dt>Impressions</dt><dd>Times an ad was served.</dd>
+        <dt>CPM</dt><dd>Cost per 1,000 impressions: spend ÷ impressions × 1,000.</dd>
+      </dl>
+    </details>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="src/metrics.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
