@@ -1,8 +1,12 @@
-# Brand Media Performance
+# media-insights-app
+
+**Brand Media Performance** dashboard.
 
 A static dashboard showing **ROAS**, **Spend** and **Impressions** for brand media, with a brand filter and breakdowns by campaign and channel.
 
 > **All data in this repo is fictitious.** Brand names, campaign names and every number in `data/brand_campaign_media_sample.csv` were generated for demonstration.
+
+New here? Start with [CONTRIBUTING.md](CONTRIBUTING.md): how we work, step by step, with a glossary.
 
 ## What it shows
 
