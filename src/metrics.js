@@ -12,6 +12,8 @@
   else root.Metrics = api;
 })(typeof self !== 'undefined' ? self : this, function () {
   const WINDOW_WEEKS = 4;
+  /** The ROAS goal shown on the ROAS card. Change it here and the label and colours follow. */
+  const ROAS_TARGET = 3.0;
 
   /** Convert CSV text cells to numbers; ignore rows with missing numbers. */
   function normalize(rows) {
@@ -35,6 +37,12 @@
 
   function roas(revenue, spend) {
     return spend ? revenue / spend : null;
+  }
+
+  /** true when ROAS is at or above the target, false when below, null when there is no ROAS. */
+  function meetsTarget(roas, target = ROAS_TARGET) {
+    if (roas == null || !Number.isFinite(roas)) return null;
+    return roas >= target;
   }
 
   function change(current, previous) {
@@ -120,5 +128,5 @@
     );
   }
 
-  return { WINDOW_WEEKS, normalize, filterByBrand, roas, change, windows, totals, kpis, weekly, byChannel, byCampaign };
+  return { WINDOW_WEEKS, ROAS_TARGET, meetsTarget, normalize, filterByBrand, roas, change, windows, totals, kpis, weekly, byChannel, byCampaign };
 });

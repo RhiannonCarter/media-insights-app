@@ -22,6 +22,15 @@ test('roas and change handle zero denominators', () => {
   assert.equal(M.change(5, 0), null);
 });
 
+test('meetsTarget is true at or above the 3.0x target, false below, null when missing', () => {
+  assert.equal(M.ROAS_TARGET, 3);
+  assert.equal(M.meetsTarget(3.5), true);
+  assert.equal(M.meetsTarget(3.0), true);
+  assert.equal(M.meetsTarget(2.99), false);
+  assert.equal(M.meetsTarget(null), null);
+  assert.equal(M.meetsTarget(NaN), null);
+});
+
 test('normalize converts CSV text to numbers and drops bad rows', () => {
   const rows = M.normalize([
     { week_start: '2026-01-05', brand: 'B', campaign: 'C', channel: 'X', spend: '10.5', revenue: '21', impressions: '100' },

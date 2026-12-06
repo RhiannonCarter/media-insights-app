@@ -62,6 +62,13 @@
       if (v == null || m.upIsGood == null || Math.abs(v) < 0.005) delta.classList.add('neutral');
       else delta.classList.add(v > 0 === m.upIsGood ? 'good' : 'bad');
     }
+
+    // ROAS target: label from the single ROAS_TARGET constant, value green when met, red when missed.
+    setText($('#roas-target'), `Target ${d3.format('.1f')(M.ROAS_TARGET)}x`);
+    const roasValue = $('[data-kpi="roas"]');
+    const hit = k ? M.meetsTarget(k.roas) : null;
+    roasValue.classList.remove('good', 'bad');
+    if (hit !== null) roasValue.classList.add(hit ? 'good' : 'bad');
   }
 
   function renderSparkline(el, data, m) {
