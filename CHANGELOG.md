@@ -5,6 +5,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Version number
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-06
+### Added
+- The ROAS card shows the ROAS target ("Target 3.0x"). The ROAS value is green when it meets the target and red when it misses (#1, #3).
+- Planning documents: product brief, roadmap and design decision ADR 0001 (#2, #4).
+
 ## [0.1.0] - 2026-12-02
 ### Added
 - Brand Media Performance dashboard: ROAS, Spend and Impressions for the last 4 weeks, with change vs the prior 4 weeks and weekly trend lines.
