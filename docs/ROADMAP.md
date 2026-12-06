@@ -13,6 +13,7 @@
 - Choose between a 4-week and an 8-week view.
 - Download a table as a CSV file.
 - Build the brand list from the data instead of typing it in.
+- Switch the dashboard to React (front end) and Python (data processing), to match our workplace's tech stack. Needs its own design decision (ADR) first: it's a large migration with a build step and updated automation.
 
 ## How items move
 **Idea → Issue (with acceptance criteria) → Approved → Built in a pull request → Reviewed → Merged → Released**
