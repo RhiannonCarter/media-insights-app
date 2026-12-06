@@ -52,6 +52,7 @@ body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.5 var(--
 .bm-label small { text-transform: none; letter-spacing: 0; }
 .bm-value { font: 400 2rem/1.15 var(--font-display); font-variant-numeric: tabular-nums; }
 .bm-delta { font-size: 12px; color: var(--muted); }
+.bm-target { font-size: 12px; color: var(--muted); }
 .bm-delta span { font-weight: 600; font-variant-numeric: tabular-nums; }
 .good { color: var(--ok); }
 .bad { color: var(--bad); }
